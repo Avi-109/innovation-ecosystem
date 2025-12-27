@@ -1,0 +1,7 @@
+{
+  "name": "Innovative Minds",
+  "description": "A futuristic 3D social platform for innovators, developers, and designers to collaborate on hackathons and startup ideas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
